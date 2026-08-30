@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — The Castle Lounge</title>
+<meta name="description" content="A visual tour of The Castle Lounge — interior, coffee, cocktails, food, desserts and events.">
+
+<link rel="icon" type="image/png" href="assets/icon.PNG">
+<link rel="apple-touch-icon" href="assets/icon.PNG">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>if(localStorage.getItem('castleDarkMode')==='true'){document.body.classList.add('dark');}</script>
+
+<div class="scroll-progress"></div>
+<div class="page-transition"></div>
+
+<div class="preloader">
+  <img src="assets/icon.PNG" alt="The Castle Lounge logo">
+  <span>The Castle Lounge</span>
+</div>
+
+<a href="https://wa.me/212616062525" target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+<header class="navbar solid">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <img src="assets/icon.PNG" alt="The Castle Lounge logo">
+      <span class="nav-logo-text">The Castle Lounge<small>Café &amp; Restaurant</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <div class="nav-drawer-head">
+        <span class="nav-drawer-brand">The Castle Lounge</span>
+      </div>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="reservation.html">Reservation</a>
+      <a href="contact.html">Contact</a>
+      <div class="nav-drawer-foot">
+        <a href="https://www.instagram.com/thecastlelounge1" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/212616062525" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-icon mode-toggle" role="button" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></a>
+      <a class="nav-icon" href="https://www.instagram.com/thecastlelounge1" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a class="nav-icon" href="https://wa.me/212616062525" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      <div class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</header>
+
+<div class="nav-backdrop"></div>
+
+<section class="page-header">
+  <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=1600&q=80" alt="The Castle Lounge bar at night">
+  <div class="page-header-content">
+    <span class="script">A Visual Tour</span>
+    <h1>Gallery</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a> <span class="gold">/</span> Gallery</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="menu-filters" data-aos="fade-up">
+      <button class="filter-btn g-filter active" data-filter="all">All</button>
+      <button class="filter-btn g-filter" data-filter="interior">Interior</button>
+      <button class="filter-btn g-filter" data-filter="coffee">Coffee</button>
+      <button class="filter-btn g-filter" data-filter="cocktails">Cocktails</button>
+      <button class="filter-btn g-filter" data-filter="food">Food</button>
+      <button class="filter-btn g-filter" data-filter="desserts">Desserts</button>
+      <button class="filter-btn g-filter" data-filter="events">Events</button>
+    </div>
+
+    <div class="gallery-masonry" data-aos="fade-up">
+      <div class="g-item" data-category="interior"><img src="https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&w=600&q=80" alt="Lounge interior with warm lighting"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+      <div class="g-item" data-category="coffee"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="Latte art"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+      <div class="g-item" data-category="food"><img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=600&q=80" alt="Plated dish"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+      <div class="g-item" data-category="desserts"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=600&q=80" alt="Chocolate lava cake"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+      <div class="g-item" data-category="cocktails"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=600&q=80" alt="Cocktail bar"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+      <div class="g-item" data-category="interior"><img src="https://images.unsplash.com/photo-1481833761820-0509d3217039?auto=format&fit=crop&w=600&q=80" alt="Dining room"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+      <div class="g-item" data-category="events"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80" alt="Candlelit event table"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+      <div class="g-item" data-category="coffee"><img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=600&q=80" alt="Coffee bar counter"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+      <div class="g-item" data-category="food"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=600&q=80" alt="Wood-fired pizza"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+      <div class="g-item" data-category="interior"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80" alt="Evening terrace seating"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+      <div class="g-item" data-category="desserts"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80" alt="Dessert with berries"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+      <div class="g-item" data-category="cocktails"><img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?auto=format&fit=crop&w=600&q=80" alt="Signature cocktail glass"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+      <div class="g-item" data-category="food"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" alt="Pasta dish"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+      <div class="g-item" data-category="coffee"><img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=600&q=80" alt="Coffee on marble table"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+      <div class="g-item" data-category="events"><img src="https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?auto=format&fit=crop&w=600&q=80" alt="Private dinner setup"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+      <div class="g-item" data-category="interior"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Lounge seating area"><i class="fa-solid fa-magnifying-glass-plus g-plus"></i></div>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox">
+  <span class="lightbox-close"><i class="fa-solid fa-xmark"></i></span>
+  <span class="lightbox-nav lightbox-prev"><i class="fa-solid fa-chevron-left"></i></span>
+  <img src="" alt="Enlarged gallery image">
+  <span class="lightbox-nav lightbox-next"><i class="fa-solid fa-chevron-right"></i></span>
+</div>
+
+<section class="cta-band">
+  <img src="https://images.unsplash.com/photo-1481833761820-0509d3217039?auto=format&fit=crop&w=1600&q=80" alt="Lounge dining room">
+  <div class="container" data-aos="fade-up">
+    <div class="script" style="font-size:26px;">Come See It Yourself</div>
+    <h2>Reserve Your Table Today</h2>
+    <a href="reservation.html" class="btn btn-gold">Book a Table</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="assets/icon.PNG" alt="The Castle Lounge logo">
+          <span class="footer-logo-text">The Castle Lounge</span>
+        </div>
+        <p class="about-text">A luxury café &amp; restaurant in Morocco — warm cream interiors, champagne-gold accents, and a menu built for slow, considered indulgence.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/thecastlelounge1" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/212616062525" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.facebook.com/share/1HUSSws5VK/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.tiktok.com/@thecastlelounge?_r=1&_t=ZS-98MFHJGPulw" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservation.html">Reservation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="https://maps.app.goo.gl/hYoU83BJX2bbKUHQ9?g_st=iw">17 rue ibnou khalikane, Palmier Casablanca</a></li>
+          <li><a href="tel:+212616062525">+212 616 062 525</a></li>
+          <li><a href="tel:+212520996388">+212 520 996 388</a></li>
+          <li><a href="#">Open Daily · 07H30 – 2H30</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Newsletter</h5>
+        <p style="font-size:13.5px;color:rgba(239,230,218,.65);margin-bottom:16px;">Seasonal menus &amp; lounge news, once a month.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email address" required>
+          <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 The Castle Lounge. All rights reserved.</span>
+      <span>Casablanca, Morocco</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

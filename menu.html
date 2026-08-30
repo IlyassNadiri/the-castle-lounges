@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — The Castle Lounge</title>
+<meta name="description" content="Explore The Castle Lounge menu — breakfast, starters, tapas, pizza, pasta, main courses, desserts, coffee, cocktails and more.">
+
+<link rel="icon" type="image/png" href="assets/icon.PNG">
+<link rel="apple-touch-icon" href="assets/icon.PNG">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>if(localStorage.getItem('castleDarkMode')==='true'){document.body.classList.add('dark');}</script>
+
+<div class="scroll-progress"></div>
+<div class="page-transition"></div>
+
+<div class="preloader">
+  <img src="assets/icon.PNG" alt="The Castle Lounge logo">
+  <span>The Castle Lounge</span>
+</div>
+
+<a href="https://wa.me/212616062525" target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+<header class="navbar solid">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <img src="assets/icon.PNG" alt="The Castle Lounge logo">
+      <span class="nav-logo-text">The Castle Lounge<small>Café &amp; Restaurant</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <div class="nav-drawer-head">
+        <span class="nav-drawer-brand">The Castle Lounge</span>
+        <button type="button" class="nav-drawer-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="reservation.html">Reservation</a>
+      <a href="contact.html">Contact</a>
+      <div class="nav-drawer-foot">
+        <a href="https://www.instagram.com/thecastlelounge1" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/212616062525" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-icon mode-toggle" role="button" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></a>
+      <a class="nav-icon" href="https://www.instagram.com/thecastlelounge1" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a class="nav-icon" href="https://wa.me/212616062525" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      <div class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</header>
+
+<div class="nav-backdrop"></div>
+
+<section class="page-header">
+  <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=80" alt="Table setting at The Castle Lounge">
+  <div class="page-header-content">
+    <span class="script">Taste the Lounge</span>
+    <h1>Our Menu</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a> <span class="gold">/</span> Menu</div>
+  </div>
+</section>
+
+<section class="section" id="menu-list">
+  <div class="container">
+
+    <div class="menu-search" data-aos="fade-up">
+      <input type="text" placeholder="Search the menu…" aria-label="Search the menu">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+
+    <div class="menu-filters" data-aos="fade-up">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="breakfast">Breakfast</button>
+      <button class="filter-btn" data-filter="starters">Cold Starters</button>
+      <button class="filter-btn" data-filter="tapas">Tapas</button>
+      <button class="filter-btn" data-filter="pizza">Pizza</button>
+      <button class="filter-btn" data-filter="pasta">Pasta</button>
+      <button class="filter-btn" data-filter="sandwiches">Sandwiches</button>
+      <button class="filter-btn" data-filter="mains">Main Courses</button>
+      <button class="filter-btn" data-filter="wraps">Wraps</button>
+      <button class="filter-btn" data-filter="desserts">Desserts</button>
+      <button class="filter-btn" data-filter="beverages">Beverages</button>
+    </div>
+
+    <p class="no-results">No dishes match your search. Try another word, or browse by category above.</p>
+
+    <!-- BREAKFAST -->
+    <div class="menu-category" id="breakfast" data-category="breakfast">
+      <div class="menu-cat-head"><h3>Breakfast</h3><div class="line"></div><span>Morning</span></div>
+      
+      <div class="menu-item-grid">
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>The Castle Breakfast</h4><span class="dots"></span><span class="price">40 DH</span></div>
+          <p>Choice of hot drink (coffee or tea), three mini pastries or toasted bread, butter, jam or honey.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Continental Breakfast</h4><span class="dots"></span><span class="price">55 DH</span></div>
+          <p>Choice of hot drink, fresh orange or carrot juice, bakery basket, butter, honey, jam, fried egg.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- COLD STARTERS -->
+    <div class="menu-category" id="starters" data-category="starters">
+      <div class="menu-cat-head"><h3>Cold Starters</h3><div class="line"></div><span>Fresh</span></div>
+      
+      <div class="menu-item-grid">
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Carpaccio de Bœuf au Parmesan</h4><span class="dots"></span><span class="price">85 DH</span></div>
+          <p>Thinly sliced beef, shaved parmesan, rocket, olive oil.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Cocktail Avocat Crevettes</h4><span class="dots"></span><span class="price">75 DH</span></div>
+          <p>Avocado, poached shrimp, citrus cocktail sauce.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Salade Quinoa</h4><span class="dots"></span><span class="price">80 DH</span></div>
+          <p>Quinoa, roasted vegetables, herbs, lemon vinaigrette.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Salade César Poulet Croustillant</h4><span class="dots"></span><span class="price">65 DH</span></div>
+          <p>Crispy chicken, romaine, parmesan, house Caesar dressing.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Salade Gambas</h4><span class="dots"></span><span class="price">65 DH</span></div>
+          <p>Grilled prawns, mixed greens, citrus dressing.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Salade Verdura</h4><span class="dots"></span><span class="price">55 DH</span></div>
+          <p>Seasonal garden greens, shaved vegetables, herb dressing.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAPAS -->
+    <div class="menu-category" id="tapas" data-category="tapas">
+      <div class="menu-cat-head"><h3>Tapas</h3><div class="line"></div><span>To Share</span></div>
+      
+      <div class="menu-item-grid">
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Briouates Viande Hachée</h4><span class="dots"></span><span class="price">50 DH</span></div>
+          <p>Crisp pastry parcels filled with spiced minced beef.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Nems Fruits de Mer</h4><span class="dots"></span><span class="price">55 DH</span></div>
+          <p>Seafood spring rolls, sweet chili dip.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Croquettes Poulet Champignons</h4><span class="dots"></span><span class="price">45 DH</span></div>
+          <p>Chicken and mushroom croquettes, herb aioli.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Croquettes Crevettes</h4><span class="dots"></span><span class="price">50 DH</span></div>
+          <p>Golden shrimp croquettes, citrus aioli.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Tortilla Espagnole</h4><span class="dots"></span><span class="price">45 DH</span></div>
+          <p>Classic Spanish potato and egg tortilla.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- PIZZAS -->
+    <div class="menu-category" id="pizzas" data-category="pizza">
+      <div class="menu-cat-head"><h3>Pizzas</h3><div class="line"></div><span>Stone-Baked</span></div>
+      
+      <div class="menu-item-grid">
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Margherita</h4><span class="dots"></span><span class="price">50 DH</span></div>
+          <p>San Marzano tomato, fior di latte mozzarella, basil.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Saumon Roquette</h4><span class="dots"></span><span class="price">85 DH</span></div>
+          <p>Smoked salmon, rocket, crème fraîche, lemon zest.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Fruits de Mer</h4><span class="dots"></span><span class="price">85 DH</span></div>
+          <p>Mixed seafood, tomato, garlic, fresh herbs.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Viande Hachée Champignons</h4><span class="dots"></span><span class="price">80 DH</span></div>
+          <p>Minced beef, mushroom, mozzarella, oregano.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Pepperoni</h4><span class="dots"></span><span class="price">75 DH</span></div>
+          <p>Spiced pepperoni, mozzarella, tomato sauce.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Thon</h4><span class="dots"></span><span class="price">70 DH</span></div>
+          <p>Tuna, red onion, olives, tomato sauce.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Poulet</h4><span class="dots"></span><span class="price">70 DH</span></div>
+          <p>Grilled chicken, peppers, mozzarella, herb oil.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Végétarienne</h4><span class="dots"></span><span class="price">65 DH</span></div>
+          <p>Seasonal vegetables, mozzarella, tomato sauce.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- PASTA -->
+    <div class="menu-category" id="pasta" data-category="pasta">
+      <div class="menu-cat-head"><h3>Pasta</h3><div class="line"></div><span>Handmade</span></div>
+      
+      <div class="menu-item-grid">
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Linguine Fruits de Mer</h4><span class="dots"></span><span class="price">50 DH</span></div>
+          <p>Linguine, mixed seafood, garlic, white wine, parsley.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Penne Poulet Champignons</h4><span class="dots"></span><span class="price">75 DH</span></div>
+          <p>Penne, chicken, mushroom, creamy sauce.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Tagliatelle Saumon</h4><span class="dots"></span><span class="price">90 DH</span></div>
+          <p>Tagliatelle, smoked salmon, dill cream sauce.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Spaghetti Bolognaise</h4><span class="dots"></span><span class="price">85 DH</span></div>
+          <p>Slow-cooked beef ragù, parmesan, fresh basil.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Penne Pesto</h4><span class="dots"></span><span class="price">69 DH</span></div>
+          <p>Basil pesto, pine nuts, parmesan, cherry tomato.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SANDWICHES -->
+    <div class="menu-category" id="sandwiches" data-category="sandwiches">
+      <div class="menu-cat-head"><h3>Sandwiches</h3><div class="line"></div><span>Light Bites</span></div>
+      
+      <div class="menu-item-grid">
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Burger Maison Double Cheddar</h4><span class="dots"></span><span class="price">65 DH</span></div>
+          <p>House beef patty, double cheddar, brioche bun.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Burger Poulet Pané</h4><span class="dots"></span><span class="price">50 DH</span></div>
+          <p>Crispy breaded chicken, house sauce, pickles.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Ciabatta Poulet Curry</h4><span class="dots"></span><span class="price">55 DH</span></div>
+          <p>Curried chicken, ciabatta bread, fresh herbs.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN COURSES -->
+    <div class="menu-category" id="main-courses" data-category="mains">
+      <div class="menu-cat-head"><h3>Main Courses</h3><div class="line"></div><span>Chef's Table</span></div>
+      <p class="menu-cat-sub">Every main course is served with a side of your choice.</p>
+      <div class="menu-item-grid">
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Filet de Bœuf</h4><span class="dots"></span><span class="price">165 DH</span></div>
+          <p>Prime beef fillet, red wine jus.</p>
+          <div class="side-selector"><button class="sel">Mashed Potatoes</button><button>Potato Wedges</button><button>Sautéed Vegetables</button><button>Tomato Pasta</button></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Pavé de Saumon</h4><span class="dots"></span><span class="price">140 DH</span></div>
+          <p>Pan-seared salmon, citrus butter.</p>
+          <div class="side-selector"><button class="sel">Mashed Potatoes</button><button>Potato Wedges</button><button>Sautéed Vegetables</button><button>Tomato Pasta</button></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Entrecôte 220g</h4><span class="dots"></span><span class="price">129 DH</span></div>
+          <p>Grilled ribeye, herb butter.</p>
+          <div class="side-selector"><button class="sel">Mashed Potatoes</button><button>Potato Wedges</button><button>Sautéed Vegetables</button><button>Tomato Pasta</button></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Poulet Farci Forestière</h4><span class="dots"></span><span class="price">90 DH</span></div>
+          <p>Stuffed chicken breast, mushroom sauce.</p>
+          <div class="side-selector"><button class="sel">Mashed Potatoes</button><button>Potato Wedges</button><button>Sautéed Vegetables</button><button>Tomato Pasta</button></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Émincé de Bœuf</h4><span class="dots"></span><span class="price">80 DH</span></div>
+          <p>Thin-sliced beef, mushroom cream sauce.</p>
+          <div class="side-selector"><button class="sel">Mashed Potatoes</button><button>Potato Wedges</button><button>Sautéed Vegetables</button><button>Tomato Pasta</button></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Escalope Parmigiana</h4><span class="dots"></span><span class="price">89 DH</span></div>
+          <p>Breaded veal escalope, tomato, parmesan.</p>
+          <div class="side-selector"><button class="sel">Mashed Potatoes</button><button>Potato Wedges</button><button>Sautéed Vegetables</button><button>Tomato Pasta</button></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Escalope Milanaise</h4><span class="dots"></span><span class="price">85 DH</span></div>
+          <p>Breaded veal escalope, lemon, rocket salad.</p>
+          <div class="side-selector"><button class="sel">Mashed Potatoes</button><button>Potato Wedges</button><button>Sautéed Vegetables</button><button>Tomato Pasta</button></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- WRAPS -->
+    <div class="menu-category" id="wraps" data-category="wraps">
+      <div class="menu-cat-head"><h3>Wraps</h3><div class="line"></div><span>On The Go</span></div>
+      
+      <div class="menu-item-grid">
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Poulet</h4><span class="dots"></span><span class="price">55 DH</span></div>
+          <p>Grilled chicken, fresh vegetables, house sauce.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Gambas Panées</h4><span class="dots"></span><span class="price">55 DH</span></div>
+          <p>Breaded prawns, crisp greens, citrus sauce.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Thon</h4><span class="dots"></span><span class="price">55 DH</span></div>
+          <p>Tuna, capers, red onion, olive oil.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- DESSERTS -->
+    <div class="menu-category" id="desserts" data-category="desserts">
+      <div class="menu-cat-head"><h3>Desserts</h3><div class="line"></div><span>Sweet Finish</span></div>
+      
+      <div class="menu-item-grid">
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Fruit Plate with Ice Cream</h4><span class="dots"></span><span class="price">80 DH</span></div>
+          <p>Seasonal fruit, choice of ice cream.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Large Fruit Salad</h4><span class="dots"></span><span class="price">55 DH</span></div>
+          <p>Fresh seasonal fruit medley.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Chocolate Lava Cake</h4><span class="dots"></span><span class="price">55 DH</span></div>
+          <p>Warm dark chocolate, molten centre, vanilla ice cream.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Tiramisu</h4><span class="dots"></span><span class="price">45 DH</span></div>
+          <p>Espresso-soaked sponge, mascarpone cream.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Exotic Crème Brûlée</h4><span class="dots"></span><span class="price">45 DH</span></div>
+          <p>Vanilla custard, caramelised sugar crust.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-top"><h4>Fruit Salad</h4><span class="dots"></span><span class="price">35 DH</span></div>
+          <p>A light seasonal fruit salad.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- BEVERAGES -->
+    <div class="menu-category" id="beverages" data-category="beverages">
+      <div class="menu-cat-head"><h3>Beverages</h3><div class="line"></div><span>Sip Slowly</span></div>
+
+      <div class="bev-columns">
+        <div>
+          <div class="bev-block">
+            <br>
+            <h4>Hot Drinks</h4>
+            <ul class="simple-list">
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Espresso</span><span class="bev-price">20 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Double Espresso</span><span class="bev-price">25 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Café Crème</span><span class="bev-price">25 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Hot Chocolate Milk</span><span class="bev-price">25 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Espresso Macchiato</span><span class="bev-price">25 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Cappuccino</span><span class="bev-price">30 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Affogato</span><span class="bev-price">30 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Milk</span><span class="bev-price">20 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Mocha</span><span class="bev-price">30 DH</span></li>
+            </ul>
+          </div>
+          <div class="bev-block">
+            <h4>Tea</h4>
+            <ul class="simple-list">
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Traditional Tea</span><span class="bev-price">20 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Verbena</span><span class="bev-price">25 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Infusion</span><span class="bev-price">25 DH</span></li>
+            </ul>
+          </div>
+          <div class="bev-block">
+            <h4>Latte Macchiato</h4>
+            <ul class="simple-list">
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Cinnamon</span><span class="bev-price">35 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Vanilla</span><span class="bev-price">35 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Hazelnut</span><span class="bev-price">35 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Caramel</span><span class="bev-price">35 DH</span></li>
+            </ul>
+          </div>
+          <div class="bev-block">
+            <h4>Chocolate</h4>
+            <ul class="simple-list">
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Hot Chocolate</span><span class="bev-price">30 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Melted Chocolate</span><span class="bev-price">35 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Nutella Chocolate</span><span class="bev-price">35 DH</span></li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="bev-block">
+            <br>
+            <h4>Soft Drinks</h4>
+            <ul class="simple-list">
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Soda</span><span class="bev-price">25 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Still Water</span><span class="bev-price">20 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Sparkling Water</span><span class="bev-price">25 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Red Bull</span><span class="bev-price">45 DH</span></li>
+            </ul>
+          </div>
+          <div class="bev-block">
+            <h4>Fresh Juices</h4>
+            <ul class="simple-list">
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Orange</span><span class="bev-price">40 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Banana</span><span class="bev-price">40 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Strawberry</span><span class="bev-price">45 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Pineapple</span><span class="bev-price">45 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Mango</span><span class="bev-price">45 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Avocado</span><span class="bev-price">50 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Fruit Cocktail</span><span class="bev-price">60 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Red Fruit Cocktail</span><span class="bev-price">65 DH</span></li>
+            </ul>
+          </div>
+          <div class="bev-block">
+            <h4>Cocktails</h4>
+            <ul class="simple-list">
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Virgin Mojito</span><span class="bev-price">45 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Red Fruit Mojito</span><span class="bev-price">50 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Passion Mojito</span><span class="bev-price">50 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Piña Colada</span><span class="bev-price">50 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Blue Hawaiian</span><span class="bev-price">50 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Bora Bora</span><span class="bev-price">50 DH</span></li>
+            </ul>
+          </div>
+          <div class="bev-block">
+            <h4>Smoothies &amp; Milkshakes</h4>
+            <ul class="simple-list">
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Mixed Berries Smoothie</span><span class="bev-price">60 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Avocado Energy Smoothie</span><span class="bev-price">60 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Tropical Smoothie</span><span class="bev-price">60 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Chocolate Milkshake</span><span class="bev-price">50 DH</span></li>
+              <li><i class="fa-solid fa-diamond"></i><span class="bev-name">Tropical Milkshake</span><span class="bev-price">50 DH</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta-band">
+  <img src="https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?auto=format&fit=crop&w=1600&q=80" alt="Fine dining plate">
+  <div class="container" data-aos="fade-up">
+    <div class="script" style="font-size:26px;">Craving Something?</div>
+    <h2>Reserve Your Table Today</h2>
+    <a href="reservation.html" class="btn btn-gold">Book a Table</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="assets/icon.PNG" alt="The Castle Lounge logo">
+          <span class="footer-logo-text">The Castle Lounge</span>
+        </div>
+        <p class="about-text">A luxury café &amp; restaurant in Morocco — warm cream interiors, champagne-gold accents, and a menu built for slow, considered indulgence.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/thecastlelounge1" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/212616062525" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.facebook.com/share/1HUSSws5VK/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.tiktok.com/@thecastlelounge?_r=1&_t=ZS-98MFHJGPulw" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reservation.html">Reservation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="https://maps.app.goo.gl/hYoU83BJX2bbKUHQ9?g_st=iw">17 rue ibnou khalikane, Palmier Casablanca</a></li>
+          <li><a href="tel:+212616062525">+212 616 062 525</a></li>
+          <li><a href="tel:+212520996388">+212 520 996 388</a></li>
+          <li><a href="#">Open Daily · 07H30 – 2H30</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Newsletter</h5>
+        <p style="font-size:13.5px;color:rgba(239,230,218,.65);margin-bottom:16px;">Seasonal menus &amp; lounge news, once a month.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email address" required>
+          <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 The Castle Lounge. All rights reserved.</span>
+      <span>Casablanca, Morocco</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
